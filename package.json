@@ -1,0 +1,12 @@
+{
+  "name": "docs-redliner",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "check:js": "node --check addon/Code.js",
+    "lint:js": "eslint addon/Code.js"
+  },
+  "devDependencies": {
+    "eslint": "^9.24.0"
+  }
+}
